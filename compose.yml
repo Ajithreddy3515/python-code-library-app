@@ -9,7 +9,7 @@ services:
     networks:
       - mynetwork
     volumes:
-      - db_data:'/var/lib/mysql'
+      - db_data:/var/lib/mysql
 
   auth_service:
     image: ajith081421/python_library:authimage
