@@ -8,6 +8,8 @@ services:
       - "3306:3306"
     networks:
       - mynetwork
+    volumes:
+      - db_data:'/var/lib/mysql'
 
   auth_service:
     image: ajith081421/python_library:authimage
@@ -57,4 +59,7 @@ services:
 
 networks:
   mynetwork:
-    driver: bridge
+    driver: overlay
+
+volumes:
+  db_data:
