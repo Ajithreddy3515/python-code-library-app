@@ -43,7 +43,7 @@ services:
       - db
 
   frontend:
-    image: shaikmustafa/arshad:frontend
+    image: ajith081421/python_library:frontendimage
     deploy:
       replicas: 1
     ports:
